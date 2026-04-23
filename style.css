@@ -1,0 +1,184 @@
+:root {
+  --preto: #0a0a0a;
+  --rosa: #c89b5d;
+  --laranja: #9a6b2f;
+  --azul-claro: #dcb981;
+  --branco: #ffffff;
+  --cinza-texto: #bcbcbc;
+  --cinza-claro: #121212;
+  --borda: rgba(255,255,255,0.08);
+  --sombra: 0 18px 45px rgba(0, 0, 0, 0.5);
+  --radius: 24px;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body, html {
+  overflow-x: hidden;
+}
+
+body {
+  background: #0a0a0a;
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* BASE */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+/* ===== TOPO ===== */
+.topo {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background: rgba(10,10,10,0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--borda);
+}
+
+.logo-texto strong {
+  color: #fff;
+}
+
+.logo-texto span {
+  color: var(--rosa);
+}
+
+/* ===== HERO ===== */
+.hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(0,0,0,0.9),
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.3)
+  );
+}
+
+.hero p {
+  color: rgba(255,255,255,0.85);
+}
+
+/* ===== BOTÕES ===== */
+.btn-secundario {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-secundario:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+  background: #0a0a0a;
+}
+
+/* TITULOS */
+.titulo-secao h2 {
+  color: #fff;
+}
+
+.titulo-secao p {
+  color: #bcbcbc;
+}
+
+/* ===== CARDS ===== */
+.servico-card,
+.passo-card,
+.rede-card,
+.video-item,
+.precos-carrossel .preco-card {
+  background: #121212;
+  border: 1px solid var(--borda);
+  color: #fff;
+}
+
+/* TEXTO DOS CARDS */
+.servico-card p,
+.passo-card p,
+.rede-card p,
+.preco-card p {
+  color: #bcbcbc;
+}
+
+/* ===== GRID IMAGENS ===== */
+.grid-fotos img {
+  border: 1px solid var(--borda);
+}
+
+/* ===== CTA ===== */
+.faixa-cta-box {
+  background: linear-gradient(90deg, #0a0a0a, #1a1a1a);
+}
+
+/* ===== PREÇOS ===== */
+.precos {
+  background: #0a0a0a;
+}
+
+/* ===== SEO ===== */
+.seo-texto {
+  background: #0a0a0a;
+}
+
+.seo-texto h2 {
+  color: #fff;
+}
+
+.seo-texto p {
+  color: #bcbcbc;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+  background: #000;
+}
+
+/* ===== WHATSAPP ===== */
+.whatsapp-fixo {
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.6);
+}
+
+/* ===== CARDS MAIS BONITOS ===== */
+.servico-card,
+.passo-card,
+.rede-card {
+  transition: 0.3s;
+}
+
+.servico-card:hover,
+.passo-card:hover,
+.rede-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--rosa);
+}
+
+/* ===== SCROLL ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rosa);
+  border-radius: 10px;
+}
